@@ -1,5 +1,6 @@
 import { listProjects, loadProjectConfig } from "../config/loader";
 import { fileExists, paths, remove } from "../config/paths";
+import { Bun } from "../bun-shim.js";
 
 // =============================================================================
 // STOP COMMAND - Stop server for a project
@@ -93,7 +94,7 @@ export async function stopAllCommand(): Promise<void> {
   const stoppedCount = await stopAllServers();
 
   if (stoppedCount === 0) {
-    console.log("No running server instances found.");
+    console.log("No running server instance instances found.");
   } else {
     console.log(`Stopped ${stoppedCount} server instance(s).`);
   }

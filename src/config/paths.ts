@@ -1,4 +1,5 @@
 import { mkdir, readdir, rm, stat } from "node:fs/promises";
+import { Bun } from "../bun-shim.js";
 import { join } from "node:path";
 
 // =============================================================================

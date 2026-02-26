@@ -15,6 +15,7 @@ import { paths } from "../config/paths";
 import { startMcpServer } from "../server";
 import { ensureOpenAIApiKey } from "./prompt";
 import { startServer, stopServer, waitForServer } from "./start";
+import { Bun } from "../bun-shim.js";
 
 // =============================================================================
 // SERVE COMMAND - Start MCP server for AI assistants

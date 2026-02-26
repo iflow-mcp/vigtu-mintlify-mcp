@@ -1,4 +1,5 @@
 import YAML from "yaml";
+import { Bun } from "../bun-shim.js";
 import { ensureDirExists, fileExists, listDir, paths, remove } from "./paths";
 import {
   DEFAULT_GLOBAL_CONFIG,

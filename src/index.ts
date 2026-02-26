@@ -1,4 +1,3 @@
-#!/usr/bin/env bun
 
 // docmole - AI documentation assistant that digs through any docs site
 import { createMintlifyBackend } from "./backends/mintlify";

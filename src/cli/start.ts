@@ -1,6 +1,8 @@
 import { DEFAULT_HOST, DEFAULT_PORT, isServerRunning } from "../backends/agno";
+import path from "path";
 import { loadProjectConfig } from "../config/loader";
 import { ensureDirExists, fileExists, paths, remove } from "../config/paths";
+import { Bun } from "../bun-shim.js";
 
 // =============================================================================
 // START - Start RAG server for a project
@@ -194,7 +196,7 @@ export async function startCommand(options: StartOptions): Promise<void> {
 /** Find the Python directory (checks if exists) */
 async function findPythonDir(): Promise<string | null> {
   const possiblePaths = [
-    `${import.meta.dir}/../../python`, // Relative to src/cli/
+    `${path.join(process.cwd(), 'src', 'cli', '..', '..', 'python')}`, // Relative to src/cli/
     `${process.cwd()}/python`, // Current working directory
     `${paths.root}/python`, // Data directory
   ];

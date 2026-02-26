@@ -1,5 +1,6 @@
 import type { BackendFactory } from "./registry";
 import type { AgnoBackendConfig, AskResult, Backend } from "./types";
+import { Bun } from "../bun-shim.js";
 
 // =============================================================================
 // LOCAL BACKEND - Calls local RAG server API

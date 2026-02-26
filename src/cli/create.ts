@@ -1,4 +1,5 @@
 import { dirname, join } from "node:path";
+import { Bun } from "../bun-shim.js";
 import { projectExists, saveProjectConfig } from "../config/loader";
 import { ensureDirExists, paths } from "../config/paths";
 import {
